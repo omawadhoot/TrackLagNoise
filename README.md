@@ -40,7 +40,6 @@ Data are saved via `Path.Combine(Application.dataPath, "../Logs", $"Participant_
 
 - **In the Unity Editor**: `<project-root>/Logs/Participant_<yyyyMMddHHmmss>/` (where `Application.dataPath` is `<project-root>/Assets`)
 - **In a standalone build (Windows / Linux)**: `<build-folder>/Logs/Participant_<yyyyMMddHHmmss>/` — next to the executable (because `Application.dataPath` is `<build-folder>/<AppName>_Data`)
-- **In a standalone build (macOS)**: `<AppName>.app/Logs/Participant_<yyyyMMddHHmmss>/` (because `Application.dataPath` is `<AppName>.app/Contents`)
 
 Each session writes two CSV files:
 
