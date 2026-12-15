@@ -1,3 +1,9 @@
 ﻿{
-
+  "trialsPerCondition" : 2,
+  "lag" : [0,150,300],
+  "noise" : [
+    {"name": "none", "amplitude":  0.0},
+    {"name": "none", "amplitude":  0.15},
+    {"name": "none", "amplitude":  0.30}
+  ]
 }
