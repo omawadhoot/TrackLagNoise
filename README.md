@@ -93,6 +93,14 @@ Below are the two datasets produced by an 18-trial test run:
   18,300,0,2.2368,4
   ```
 
+## How Timing Is Handled
+
+All timing in the experiment is decoupled from frame rate:
+
+- **CSV Timestamps**: `TrialManager.LateUpdate()` logs `Time.realtimeSinceStartupAsDouble` (to 6 decimal places), giving high-resolution, frame-rate-independent wall-clock timestamps in seconds.
+- **Cursor Lag**: `FollowCursor.Update()` buffers `(Time.time, worldPosition)` samples in a `Queue` and dequeues entries once `(Time.time - positionHistory.Peek().time) > lagSeconds`, so `0`, `150`, and `300` ms delays are based on elapsed time rather than a fixed frame count.
+- **Trial Countdown & Target Motion**: Both the 10-second trial timer in `TrialManager` (`timeRemaining -= Time.deltaTime`) and the Perlin-noise target movement in `MoveTheTarget` (`trialTimer += Time.deltaTime`) advance using `Time.deltaTime`.
+
 ## What the Config File Controls
 
 `Assets/StreamingAssets/config.json` defines the experimental conditions and trial count:
