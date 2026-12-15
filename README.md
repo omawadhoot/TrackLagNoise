@@ -26,10 +26,13 @@ A simple Unity project for running a 2D cursor-tracking experiment that measures
 7. Click **Next Trial** and repeat until `"Experiment Complete"` appears.
 
 ![Active tracking trial with countdown timer](docs/images/active-trial.png)
+*Active tracking trial with countdown timer*
 
 ![Post-trial control rating prompt (1 to 7)](docs/images/rating-panel.png)
+*Post-trial control rating prompt (1 to 7)*
 
 ![Experiment complete screen](docs/images/experiment-complete.png)
+*Experiment complete screen*
 
 ## Where Data Are Saved
 
@@ -52,6 +55,7 @@ Each session writes two CSV files:
   `mean_tracking_error` is the average 2D Euclidean distance between the displayed cursor and the target across all frames in that trial.
 
 ![Saved frame-level and trial-level CSV files in Participant log folder](docs/images/logs-csv-files.png)
+*Saved frame-level and trial-level CSV files in the Participant log folder*
 
 ### Sample Datasets (Test Run)
 
