@@ -19,6 +19,7 @@
 /[Oo]bj/
 /[Bb]uild/
 /[Bb]uilds/
+# Unity logs and experiment participant CSV output (Logs/Participant_*)
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
 *.log
@@ -110,5 +111,13 @@ InitTestScene*.unity*
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
 
-# Auto-generated cache in Assets folder
+# Auto-generated cache and recovery files in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
